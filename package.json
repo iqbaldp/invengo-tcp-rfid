@@ -1,0 +1,26 @@
+{
+  "name": "rfid-scanner-device-mock",
+  "version": "1.0.0",
+  "description": "Mock RFID Scanner TCP Server simulating Invengo XC-RF862 UHF RFID Reader",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js"
+  },
+  "keywords": [
+    "rfid",
+    "mock",
+    "tcp",
+    "invengo",
+    "uhf",
+    "simulator"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "socket.io": "^4.7.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

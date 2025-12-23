@@ -1,0 +1,11 @@
+{
+  "name": "Multiple Tags (5 items)",
+  "description": "Standard multi-tag scenario",
+  "selected_epcs": [
+    "GUN0000A511C1C14CB5",
+    "RAD00004C4161E6BCFA",
+    "BAT00001008FDF5253E",
+    "FLA000026F382C0DABE",
+    "VES00007CAF500DB345"
+  ]
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mock RFID Scanner Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🔴 Mock RFID Scanner Dashboard</h1>
+    <div class="status">
+      <span id="connection-status" class="badge">Disconnected</span>
+      <span id="tcp-clients" class="badge">TCP: 0</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- Item Selection Panel -->
+    <section class="item-selection">
+      <h2>📦 Scan Simulation</h2>
+      <p class="instruction">Click SKU to expand and select specific EPCs, or use quick select buttons</p>
+
+      <!-- Scenario Selector -->
+      <div class="scenario-selector">
+        <label for="scenario-select">Quick Load Preset:</label>
+        <select id="scenario-select">
+          <option value="">-- Select Preset --</option>
+        </select>
+        <button id="load-scenario-btn" class="btn-secondary" disabled>Load Preset</button>
+      </div>
+
+      <div id="sku-items" class="sku-list">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="selection-summary">
+        <strong>Total Selected:</strong>
+        <span id="selected-count">0 EPCs</span>
+        <div class="action-buttons">
+          <button id="clear-all-selection" class="btn-secondary">Clear All</button>
+          <button id="apply-selection" class="btn-primary">Apply Selection</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Status Panel -->
+    <section class="status-panel">
+      <h2>Status</h2>
+      <div class="status-grid">
+        <div class="status-item">
+          <label>Scanning Mode:</label>
+          <span id="scanning-mode" class="badge">OFF</span>
+        </div>
+        <div class="status-item">
+          <label>Active Scenario:</label>
+          <span id="active-scenario">None</span>
+        </div>
+        <div class="status-item">
+          <label>Items in Scanner:</label>
+          <span id="items-in-scanner">0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="statistics">
+      <h2>Statistics</h2>
+      <div class="stat-grid">
+        <div class="stat-card">
+          <div class="stat-label">Total Polls</div>
+          <div class="stat-value" id="stat-polls">0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Total Events</div>
+          <div class="stat-value" id="stat-events">0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Uptime</div>
+          <div class="stat-value" id="stat-uptime">0s</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real-time Events Log -->
+    <section class="events-log">
+      <h2>Real-time Events</h2>
+      <div class="log-controls">
+        <button id="clear-log">Clear Log</button>
+        <label>
+          <input type="checkbox" id="auto-scroll" checked>
+          Auto-scroll
+        </label>
+      </div>
+      <div id="log-container" class="log-container">
+        <!-- Events will be added here dynamically -->
+      </div>
+    </section>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

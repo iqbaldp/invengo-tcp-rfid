@@ -1,0 +1,22 @@
+{
+  "name": "Night Patrol 1",
+  "description": "Complete night patrol equipment configuration with all necessary tactical gear",
+  "selected_epcs": [
+    "BAT00001008FDF5253E",
+    "VES00007CAF500DB345",
+    "VES00011A5F44992D8D",
+    "CAM0000D6925DC3A8AF",
+    "GPS00005BC1008CCE97",
+    "GPS0001FA7B4628EFDF",
+    "GPS0003FA9AE83F034C",
+    "WHI000044A0B89A8B16",
+    "WHI00010DABC0CB7ABD",
+    "GUN0000A511C1C14CB5",
+    "RAD00004C4161E6BCFA",
+    "RAD00012F75A8A320BE",
+    "RAD000299624746D778",
+    "CUF00003F57DDF6AF11",
+    "CUF0001774579B54E75",
+    "HEL00018C8FCF9FA908"
+  ]
+}
