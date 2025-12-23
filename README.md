@@ -1,15 +1,15 @@
-# Mock RFID Scanner TCP Server
+# RFID Scanner TCP Server
 
 Simulates the Invengo XC-RF862 UHF RFID Reader for rapid development without physical hardware access.
 
-## 🎯 Features
+## Features
 
-- **100% Protocol Compatible** - Zero code changes required in React Native app
+- **100% Protocol Compatible** TCP protocol compatible
 - **TCP Server** on port 5000 implementing Invengo protocol
 - **Web Dashboard** on port 3000 for monitoring and control
 - **Master Inventory System** - Manage 10 SKUs with 34+ EPCs
-- **Intuitive Item Selection** - Browse SKUs and EPCs with checkboxes
-- **Realistic Simulation**:
+- **Item Selection** - Browse SKUs and EPCs with checkboxes
+- **Scanning Simulation**:
   - EPC duplication (60% once, 30% twice, 10% 3+ times)
   - RSSI variation (±5 dBm)
   - Read probability (70-95% per tag)
@@ -20,7 +20,7 @@ Simulates the Invengo XC-RF862 UHF RFID Reader for rapid development without phy
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -135,7 +135,7 @@ Retrieve accumulated tag events.
 
 ---
 
-## 🎮 Web Dashboard Usage
+## Web Dashboard Usage
 
 ### Preset Mode (Quick Testing)
 
