@@ -1,5 +1,5 @@
 const logger = require('../utils/logger');
-const { handleAntennaConfigs, handleInventoryTag, handleEventPoll } = require('./commands');
+const { handleAntennaConfigs, handleInventoryTag, handleEventPoll, handleEventClear } = require('./commands');
 
 class MessageHandler {
   constructor(appState) {
@@ -8,7 +8,8 @@ class MessageHandler {
     this.commandHandlers = {
       antennaConfigs: handleAntennaConfigs,
       inventoryTag: handleInventoryTag,
-      eventPoll: handleEventPoll
+      eventPoll: handleEventPoll,
+      eventClear: handleEventClear
     };
   }
 

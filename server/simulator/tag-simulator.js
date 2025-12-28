@@ -8,12 +8,17 @@ class TagSimulator {
     this.rssiCalculator = new RSSICalculator();
   }
 
-  generatePollEvents() {
+  generatePollEvents(activeAntennas = ['ant1', 'ant2', 'ant3', 'ant4']) {
     const selectedEPCs = this.inventoryManager.getSelection();
-    console.log(`[TagSimulator] Generating poll events for ${selectedEPCs.length} selected EPCs`);
+
+    const filteredEPCs = selectedEPCs.filter(epc =>
+      activeAntennas.includes(`ant${epc.antenna}`)
+    );
+
+    console.log(`[TagSimulator] Active antennas: ${activeAntennas.join(', ')} | EPCs: ${selectedEPCs.length} total, ${filteredEPCs.length} in range`);
     const events = [];
 
-    for (const epcData of selectedEPCs) {
+    for (const epcData of filteredEPCs) {
       if (Math.random() > epcData.read_probability) {
         continue;
       }

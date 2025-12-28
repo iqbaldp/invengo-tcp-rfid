@@ -54,8 +54,24 @@ function handleEventPoll(params, appState) {
   };
 }
 
+/**
+ * Clears all pending events from the event buffer.
+ * This command should be called before changing antenna configuration
+ * to ensure clean results, matching the behavior of the physical Invengo device.
+ */
+function handleEventClear(params, appState) {
+  appState.clearEventQueue();
+
+  return {
+    eventClear: {
+      success: {}
+    }
+  };
+}
+
 module.exports = {
   handleAntennaConfigs,
   handleInventoryTag,
-  handleEventPoll
+  handleEventPoll,
+  handleEventClear
 };

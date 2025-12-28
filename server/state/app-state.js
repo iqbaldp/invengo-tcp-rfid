@@ -70,8 +70,16 @@ class AppState {
     this.setScanningMode('off');
   }
 
+  getActiveAntennas() {
+    if (!this.antennaConfig?.antennaPorts) {
+      return ['ant1'];
+    }
+    return this.antennaConfig.antennaPorts.map(port => port.antenna);
+  }
+
   executePoll() {
-    const events = this.tagSimulator.generatePollEvents();
+    const activeAntennas = this.getActiveAntennas();
+    const events = this.tagSimulator.generatePollEvents(activeAntennas);
 
     this.eventQueue.push(...events);
     this.stats.totalPolls++;

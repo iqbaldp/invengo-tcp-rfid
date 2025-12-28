@@ -16,14 +16,14 @@
         {
           "epc_code": "GUN0001113E9C437EFF",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.88,
           "status": "Scanned"
         },
         {
           "epc_code": "GUN0002D0D276FDEBFD",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.85,
           "status": "Scanned"
         },
@@ -37,14 +37,14 @@
         {
           "epc_code": "GUN0004758897FBD28D",
           "rssi_baseline": -47,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.9,
           "status": "Scanned"
         },
         {
           "epc_code": "GUN0005682478C78646",
           "rssi_baseline": -49,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.87,
           "status": "Scanned"
         },
@@ -58,14 +58,14 @@
         {
           "epc_code": "GUN0007E417799A82C3",
           "rssi_baseline": -51,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.84,
           "status": "Scanned"
         },
         {
           "epc_code": "GUN000807D3B3ECBAA3",
           "rssi_baseline": -45,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.92,
           "status": "Scanned"
         },
@@ -79,14 +79,14 @@
         {
           "epc_code": "GUN000AC802962FB293",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.91,
           "status": "Scanned"
         },
         {
           "epc_code": "GUN000BD19FC964131A",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.85,
           "status": "Scanned"
         },
@@ -100,14 +100,14 @@
         {
           "epc_code": "GUN000DFE5032030744",
           "rssi_baseline": -49,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.86,
           "status": "Scanned"
         },
         {
           "epc_code": "GUN000E13D2C612A307",
           "rssi_baseline": -45,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.92,
           "status": "Scanned"
         },
@@ -121,14 +121,14 @@
         {
           "epc_code": "GUN0010035B035B5E1C",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.9,
           "status": "Scanned"
         },
         {
           "epc_code": "GUN0011141AD3F64EB6",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.85,
           "status": "Scanned"
         },
@@ -142,14 +142,14 @@
         {
           "epc_code": "GUN001373459B723C46",
           "rssi_baseline": -49,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.87,
           "status": "Scanned"
         },
         {
           "epc_code": "GUN001462C96F012B55",
           "rssi_baseline": -45,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.92,
           "status": "Scanned"
         },
@@ -163,14 +163,14 @@
         {
           "epc_code": "GUN0016E7C6E993F6AA",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.9,
           "status": "Scanned"
         },
         {
           "epc_code": "GUN0017061A926122F3",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.85,
           "status": "Scanned"
         },
@@ -184,14 +184,14 @@
         {
           "epc_code": "GUN0019D9E2C7255BAE",
           "rssi_baseline": -49,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.87,
           "status": "Scanned"
         },
         {
           "epc_code": "GUN001AF77DE494C532",
           "rssi_baseline": -45,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.92,
           "status": "Scanned"
         },
@@ -205,14 +205,14 @@
         {
           "epc_code": "GUN001C6E091D612454",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.85,
           "status": "Scanned"
         },
         {
           "epc_code": "GUN001D8DB812662500",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.91,
           "status": "Scanned"
         },
@@ -226,14 +226,14 @@
         {
           "epc_code": "GUN001F919C16056AAF",
           "rssi_baseline": -49,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.87,
           "status": "Unscanned"
         },
         {
           "epc_code": "GUN002075FABE99AA94",
           "rssi_baseline": -44,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.93,
           "status": "Unscanned"
         },
@@ -247,14 +247,14 @@
         {
           "epc_code": "GUN00225E92B3D103D9",
           "rssi_baseline": -45,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.92,
           "status": "Unscanned"
         },
         {
           "epc_code": "GUN0023E83C481CEB82",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.88,
           "status": "Unscanned"
         },
@@ -268,14 +268,14 @@
         {
           "epc_code": "GUN002542FDC56BF341",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.85,
           "status": "Unscanned"
         },
         {
           "epc_code": "GUN00269DF2F045B844",
           "rssi_baseline": -47,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.89,
           "status": "Unscanned"
         },
@@ -339,14 +339,14 @@
         {
           "epc_code": "RAD00004C4161E6BCFA",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.9,
           "status": "Scanned"
         },
         {
           "epc_code": "RAD00012F75A8A320BE",
           "rssi_baseline": -52,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.87,
           "status": "Scanned"
         },
@@ -360,14 +360,14 @@
         {
           "epc_code": "RAD000393623ED5EE05",
           "rssi_baseline": -51,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.86,
           "status": "Scanned"
         },
         {
           "epc_code": "RAD00047DF7018B9377",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.88,
           "status": "Scanned"
         },
@@ -381,14 +381,14 @@
         {
           "epc_code": "RAD0006445884304212",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.91,
           "status": "Scanned"
         },
         {
           "epc_code": "RAD00078C496035D0C1",
           "rssi_baseline": -51,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.87,
           "status": "Scanned"
         },
@@ -402,14 +402,14 @@
         {
           "epc_code": "RAD000917CD825092CC",
           "rssi_baseline": -52,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.86,
           "status": "Scanned"
         },
         {
           "epc_code": "RAD000A401249A90629",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.89,
           "status": "Scanned"
         },
@@ -423,14 +423,14 @@
         {
           "epc_code": "RAD000C1D915D85855B",
           "rssi_baseline": -49,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.9,
           "status": "Scanned"
         },
         {
           "epc_code": "RAD000DDE49D8955C52",
           "rssi_baseline": -53,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.84,
           "status": "Scanned"
         },
@@ -444,14 +444,14 @@
         {
           "epc_code": "RAD000F8D2086667A78",
           "rssi_baseline": -52,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.87,
           "status": "Scanned"
         },
         {
           "epc_code": "RAD0010C1058C87E081",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.91,
           "status": "Scanned"
         },
@@ -465,14 +465,14 @@
         {
           "epc_code": "RAD0012BC76E980987F",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.88,
           "status": "Scanned"
         },
         {
           "epc_code": "RAD00133FFCE9A69E23",
           "rssi_baseline": -49,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.9,
           "status": "Scanned"
         },
@@ -486,14 +486,14 @@
         {
           "epc_code": "RAD0015596C72702E4A",
           "rssi_baseline": -52,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.87,
           "status": "Scanned"
         },
         {
           "epc_code": "RAD00168579483F1E00",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.91,
           "status": "Scanned"
         },
@@ -507,14 +507,14 @@
         {
           "epc_code": "RAD0018E54B492A6AE3",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.88,
           "status": "Scanned"
         },
         {
           "epc_code": "RAD00193F7B301577A2",
           "rssi_baseline": -49,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.9,
           "status": "Scanned"
         },
@@ -528,14 +528,14 @@
         {
           "epc_code": "RAD001B4E3E5608ABB0",
           "rssi_baseline": -52,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.87,
           "status": "Scanned"
         },
         {
           "epc_code": "RAD001CF7327EBABCDE",
           "rssi_baseline": -49,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.89,
           "status": "Scanned"
         },
@@ -549,14 +549,14 @@
         {
           "epc_code": "RAD001E8DCB227212CC",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.88,
           "status": "Unscanned"
         },
         {
           "epc_code": "RAD001F6839ACD9FAC8",
           "rssi_baseline": -53,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.85,
           "status": "Unscanned"
         },
@@ -570,14 +570,14 @@
         {
           "epc_code": "RAD0021973EC9FF5856",
           "rssi_baseline": -51,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.87,
           "status": "Unscanned"
         },
         {
           "epc_code": "RAD0022D31725A7C2C5",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.89,
           "status": "Unscanned"
         },
@@ -591,14 +591,14 @@
         {
           "epc_code": "RAD0024A0EAB3166DF5",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.91,
           "status": "Unscanned"
         },
         {
           "epc_code": "RAD002512C040143B54",
           "rssi_baseline": -51,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.86,
           "status": "Unscanned"
         },
@@ -612,7 +612,7 @@
         {
           "epc_code": "RAD00276818863302C9",
           "rssi_baseline": -49,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.9,
           "status": "Unscanned"
         }
@@ -669,7 +669,7 @@
         {
           "epc_code": "BAT00001008FDF5253E",
           "rssi_baseline": -42,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.95,
           "status": "Scanned"
         },
@@ -683,14 +683,14 @@
         {
           "epc_code": "BAT00026001A2B053F9",
           "rssi_baseline": -43,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.94,
           "status": "Scanned"
         },
         {
           "epc_code": "BAT0003C7641981C8C9",
           "rssi_baseline": -41,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.96,
           "status": "Scanned"
         },
@@ -704,14 +704,14 @@
         {
           "epc_code": "BAT00056E20A0ADF97F",
           "rssi_baseline": -42,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.95,
           "status": "Scanned"
         },
         {
           "epc_code": "BAT0006BAEFFFBA4274",
           "rssi_baseline": -43,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.94,
           "status": "Scanned"
         },
@@ -725,14 +725,14 @@
         {
           "epc_code": "BAT000829ECAEB9299F",
           "rssi_baseline": -40,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.97,
           "status": "Scanned"
         },
         {
           "epc_code": "BAT00098BE0FC28BED6",
           "rssi_baseline": -43,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.94,
           "status": "Scanned"
         },
@@ -746,14 +746,14 @@
         {
           "epc_code": "BAT000BEDDC34B45BD2",
           "rssi_baseline": -44,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.93,
           "status": "Scanned"
         },
         {
           "epc_code": "BAT000C5A808168565D",
           "rssi_baseline": -41,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.96,
           "status": "Scanned"
         },
@@ -767,14 +767,14 @@
         {
           "epc_code": "BAT000EC2C1D8A40B06",
           "rssi_baseline": -45,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.92,
           "status": "Scanned"
         },
         {
           "epc_code": "BAT000F879DA00BF677",
           "rssi_baseline": -42,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.95,
           "status": "Scanned"
         },
@@ -788,14 +788,14 @@
         {
           "epc_code": "BAT00112CB46D23EBFA",
           "rssi_baseline": -43,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.94,
           "status": "Scanned"
         },
         {
           "epc_code": "BAT00122CFC3DC2388B",
           "rssi_baseline": -41,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.96,
           "status": "Scanned"
         },
@@ -809,14 +809,14 @@
         {
           "epc_code": "BAT001403A001DF3BFE",
           "rssi_baseline": -45,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.92,
           "status": "Scanned"
         },
         {
           "epc_code": "BAT001594D17EF1A5B6",
           "rssi_baseline": -42,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.95,
           "status": "Scanned"
         },
@@ -830,14 +830,14 @@
         {
           "epc_code": "BAT001752DB8059F19E",
           "rssi_baseline": -43,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.94,
           "status": "Scanned"
         },
         {
           "epc_code": "BAT00184C28739B381E",
           "rssi_baseline": -41,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.96,
           "status": "Scanned"
         },
@@ -851,14 +851,14 @@
         {
           "epc_code": "BAT001A78CA326430D9",
           "rssi_baseline": -42,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.95,
           "status": "Scanned"
         },
         {
           "epc_code": "BAT001BD31CAF3B5A0E",
           "rssi_baseline": -44,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.93,
           "status": "Scanned"
         },
@@ -872,14 +872,14 @@
         {
           "epc_code": "BAT001DB242E4A9F1A5",
           "rssi_baseline": -41,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.96,
           "status": "Scanned"
         },
         {
           "epc_code": "BAT001EBDEB3729AAC5",
           "rssi_baseline": -45,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.92,
           "status": "Unscanned"
         },
@@ -893,14 +893,14 @@
         {
           "epc_code": "BAT002014343E182EB5",
           "rssi_baseline": -43,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.94,
           "status": "Unscanned"
         },
         {
           "epc_code": "BAT00219E4B5ABF7989",
           "rssi_baseline": -44,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.93,
           "status": "Unscanned"
         },
@@ -914,14 +914,14 @@
         {
           "epc_code": "BAT00233286CB36812C",
           "rssi_baseline": -42,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.95,
           "status": "Unscanned"
         },
         {
           "epc_code": "BAT0024CF33011CD03E",
           "rssi_baseline": -44,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.93,
           "status": "Unscanned"
         },
@@ -935,14 +935,14 @@
         {
           "epc_code": "BAT00266E07073E5239",
           "rssi_baseline": -41,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.96,
           "status": "Unscanned"
         },
         {
           "epc_code": "BAT00272C3C7FAFB1FC",
           "rssi_baseline": -42,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.95,
           "status": "Unscanned"
         }
@@ -1006,14 +1006,14 @@
         {
           "epc_code": "FLA0001A4EA5873DC53",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.89,
           "status": "Scanned"
         },
         {
           "epc_code": "FLA00024A3E78A4EFED",
           "rssi_baseline": -45,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.92,
           "status": "Scanned"
         },
@@ -1027,14 +1027,14 @@
         {
           "epc_code": "FLA0004D09139156213",
           "rssi_baseline": -49,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.88,
           "status": "Scanned"
         },
         {
           "epc_code": "FLA0005BFFAB8353B48",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.91,
           "status": "Scanned"
         },
@@ -1048,14 +1048,14 @@
         {
           "epc_code": "FLA00079ADCE3D8AB4D",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.89,
           "status": "Scanned"
         },
         {
           "epc_code": "FLA0008BB90EE3F812A",
           "rssi_baseline": -45,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.92,
           "status": "Scanned"
         },
@@ -1069,14 +1069,14 @@
         {
           "epc_code": "FLA000AC06E8A7DD0F5",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.91,
           "status": "Scanned"
         },
         {
           "epc_code": "FLA000BFD29E671DF97",
           "rssi_baseline": -49,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.87,
           "status": "Scanned"
         },
@@ -1090,14 +1090,14 @@
         {
           "epc_code": "FLA000DBF2E99D0F181",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.89,
           "status": "Scanned"
         },
         {
           "epc_code": "FLA000E40E16BB1CE4C",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.91,
           "status": "Scanned"
         },
@@ -1111,14 +1111,14 @@
         {
           "epc_code": "FLA00101BBD8C5D3EE8",
           "rssi_baseline": -44,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.93,
           "status": "Scanned"
         },
         {
           "epc_code": "FLA001109BEBEBB4087",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.88,
           "status": "Scanned"
         },
@@ -1132,14 +1132,14 @@
         {
           "epc_code": "FLA001348A0C90512D1",
           "rssi_baseline": -47,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.9,
           "status": "Scanned"
         },
         {
           "epc_code": "FLA00145CEA0A44AA49",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.91,
           "status": "Scanned"
         },
@@ -1153,14 +1153,14 @@
         {
           "epc_code": "FLA001619E7C2B12895",
           "rssi_baseline": -44,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.93,
           "status": "Scanned"
         },
         {
           "epc_code": "FLA0017BD984A1A4582",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.88,
           "status": "Scanned"
         },
@@ -1174,14 +1174,14 @@
         {
           "epc_code": "FLA00190EB5EF445E62",
           "rssi_baseline": -47,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.9,
           "status": "Scanned"
         },
         {
           "epc_code": "FLA001AC2CF7381838F",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.91,
           "status": "Scanned"
         },
@@ -1195,14 +1195,14 @@
         {
           "epc_code": "FLA001CD771B50C872D",
           "rssi_baseline": -45,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.92,
           "status": "Scanned"
         },
         {
           "epc_code": "FLA001DEFD771C27F3F",
           "rssi_baseline": -47,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.9,
           "status": "Scanned"
         },
@@ -1216,14 +1216,14 @@
         {
           "epc_code": "FLA001F959725145B3E",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.91,
           "status": "Unscanned"
         },
         {
           "epc_code": "FLA002049F597F55A8F",
           "rssi_baseline": -44,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.93,
           "status": "Unscanned"
         },
@@ -1237,14 +1237,14 @@
         {
           "epc_code": "FLA00222D469DA7268F",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.91,
           "status": "Unscanned"
         },
         {
           "epc_code": "FLA0023F9ED2A1D742D",
           "rssi_baseline": -47,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.9,
           "status": "Unscanned"
         },
@@ -1258,14 +1258,14 @@
         {
           "epc_code": "FLA002543C453D5BFC3",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.88,
           "status": "Unscanned"
         },
         {
           "epc_code": "FLA00268659C1A9D8C3",
           "rssi_baseline": -45,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.92,
           "status": "Unscanned"
         },
@@ -1329,14 +1329,14 @@
         {
           "epc_code": "VES00007CAF500DB345",
           "rssi_baseline": -55,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.82,
           "status": "Scanned"
         },
         {
           "epc_code": "VES00011A5F44992D8D",
           "rssi_baseline": -54,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.83,
           "status": "Scanned"
         },
@@ -1350,14 +1350,14 @@
         {
           "epc_code": "VES000337C9F2281E24",
           "rssi_baseline": -53,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.84,
           "status": "Scanned"
         },
         {
           "epc_code": "VES000483D6D9E41A3A",
           "rssi_baseline": -55,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.82,
           "status": "Scanned"
         },
@@ -1371,14 +1371,14 @@
         {
           "epc_code": "VES0006AB0A1AC35A6D",
           "rssi_baseline": -54,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.83,
           "status": "Scanned"
         },
         {
           "epc_code": "VES000770843D6059AD",
           "rssi_baseline": -56,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.81,
           "status": "Scanned"
         },
@@ -1392,14 +1392,14 @@
         {
           "epc_code": "VES0009BA2F830364EC",
           "rssi_baseline": -53,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.84,
           "status": "Scanned"
         },
         {
           "epc_code": "VES000A78D7733D614A",
           "rssi_baseline": -54,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.83,
           "status": "Scanned"
         },
@@ -1413,14 +1413,14 @@
         {
           "epc_code": "VES000C7EACF3A6D8F0",
           "rssi_baseline": -55,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.82,
           "status": "Scanned"
         },
         {
           "epc_code": "VES000DEB3F56FE42D3",
           "rssi_baseline": -57,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.8,
           "status": "Scanned"
         },
@@ -1434,14 +1434,14 @@
         {
           "epc_code": "VES000FE4C086C45044",
           "rssi_baseline": -55,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.82,
           "status": "Scanned"
         },
         {
           "epc_code": "VES00108A0C45B88CA9",
           "rssi_baseline": -53,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.84,
           "status": "Scanned"
         },
@@ -1455,14 +1455,14 @@
         {
           "epc_code": "VES0012A04AA52DAFB9",
           "rssi_baseline": -54,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.83,
           "status": "Scanned"
         },
         {
           "epc_code": "VES00137EFA90E68B18",
           "rssi_baseline": -55,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.82,
           "status": "Scanned"
         },
@@ -1476,14 +1476,14 @@
         {
           "epc_code": "VES0015FAB48BF883B8",
           "rssi_baseline": -55,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.82,
           "status": "Scanned"
         },
         {
           "epc_code": "VES0016310CD3E478B0",
           "rssi_baseline": -53,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.84,
           "status": "Scanned"
         },
@@ -1497,14 +1497,14 @@
         {
           "epc_code": "VES0018AD0A6FFB3871",
           "rssi_baseline": -54,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.83,
           "status": "Scanned"
         },
         {
           "epc_code": "VES0019EA9963DC6320",
           "rssi_baseline": -55,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.82,
           "status": "Scanned"
         },
@@ -1518,14 +1518,14 @@
         {
           "epc_code": "VES001B637E5C167493",
           "rssi_baseline": -54,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.83,
           "status": "Scanned"
         },
         {
           "epc_code": "VES001CDFF9F19809E6",
           "rssi_baseline": -56,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.81,
           "status": "Scanned"
         },
@@ -1539,14 +1539,14 @@
         {
           "epc_code": "VES001E9B8AEF718EF8",
           "rssi_baseline": -55,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.82,
           "status": "Unscanned"
         },
         {
           "epc_code": "VES001F83D0C3BBE8BD",
           "rssi_baseline": -57,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.8,
           "status": "Unscanned"
         },
@@ -1560,14 +1560,14 @@
         {
           "epc_code": "VES00212B8B0C82CE17",
           "rssi_baseline": -56,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.81,
           "status": "Unscanned"
         },
         {
           "epc_code": "VES0022260379C6EDAE",
           "rssi_baseline": -54,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.83,
           "status": "Unscanned"
         },
@@ -1581,14 +1581,14 @@
         {
           "epc_code": "VES002426B0093742EB",
           "rssi_baseline": -53,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.84,
           "status": "Unscanned"
         },
         {
           "epc_code": "VES0025EC0D2FEBBBEA",
           "rssi_baseline": -56,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.81,
           "status": "Unscanned"
         },
@@ -1602,7 +1602,7 @@
         {
           "epc_code": "VES002724252B6A4CB6",
           "rssi_baseline": -55,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.82,
           "status": "Unscanned"
         }
@@ -1659,7 +1659,7 @@
         {
           "epc_code": "CUF00003F57DDF6AF11",
           "rssi_baseline": -40,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.96,
           "status": "Scanned"
         },
@@ -1673,14 +1673,14 @@
         {
           "epc_code": "CUF0002E7561F878387",
           "rssi_baseline": -39,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.97,
           "status": "Scanned"
         },
         {
           "epc_code": "CUF0003DE8BF29D7D48",
           "rssi_baseline": -42,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.94,
           "status": "Scanned"
         },
@@ -1694,14 +1694,14 @@
         {
           "epc_code": "CUF000574A787471C67",
           "rssi_baseline": -38,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.98,
           "status": "Scanned"
         },
         {
           "epc_code": "CUF000685AB1C445D89",
           "rssi_baseline": -41,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.95,
           "status": "Scanned"
         },
@@ -1715,14 +1715,14 @@
         {
           "epc_code": "CUF0008BA5E7527D5B0",
           "rssi_baseline": -42,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.94,
           "status": "Scanned"
         },
         {
           "epc_code": "CUF0009FA42D4FE15E0",
           "rssi_baseline": -40,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.96,
           "status": "Scanned"
         },
@@ -1736,14 +1736,14 @@
         {
           "epc_code": "CUF000BF7FD72ADC57A",
           "rssi_baseline": -39,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.97,
           "status": "Scanned"
         },
         {
           "epc_code": "CUF000C9FFCDF80ED76",
           "rssi_baseline": -38,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.98,
           "status": "Scanned"
         },
@@ -1757,14 +1757,14 @@
         {
           "epc_code": "CUF000E44EBE8F11025",
           "rssi_baseline": -40,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.96,
           "status": "Scanned"
         },
         {
           "epc_code": "CUF000F8E6812E82BEB",
           "rssi_baseline": -41,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.95,
           "status": "Scanned"
         },
@@ -1778,14 +1778,14 @@
         {
           "epc_code": "CUF0011E26FFD7F3045",
           "rssi_baseline": -40,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.96,
           "status": "Scanned"
         },
         {
           "epc_code": "CUF0012F06D50184B0E",
           "rssi_baseline": -42,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.94,
           "status": "Scanned"
         },
@@ -1799,14 +1799,14 @@
         {
           "epc_code": "CUF0014714FA45AF55B",
           "rssi_baseline": -40,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.96,
           "status": "Scanned"
         },
         {
           "epc_code": "CUF00151DD0D93CD4BC",
           "rssi_baseline": -41,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.95,
           "status": "Scanned"
         },
@@ -1820,14 +1820,14 @@
         {
           "epc_code": "CUF0017AE3F49FA1478",
           "rssi_baseline": -40,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.96,
           "status": "Scanned"
         },
         {
           "epc_code": "CUF0018F51A09010CE4",
           "rssi_baseline": -42,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.94,
           "status": "Scanned"
         },
@@ -1841,14 +1841,14 @@
         {
           "epc_code": "CUF001A84FEFC44AFC9",
           "rssi_baseline": -40,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.96,
           "status": "Scanned"
         },
         {
           "epc_code": "CUF001BCA84507E600D",
           "rssi_baseline": -41,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.95,
           "status": "Scanned"
         },
@@ -1862,14 +1862,14 @@
         {
           "epc_code": "CUF001DC9C46B252AF1",
           "rssi_baseline": -42,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.94,
           "status": "Scanned"
         },
         {
           "epc_code": "CUF001E8C082926B483",
           "rssi_baseline": -40,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.96,
           "status": "Unscanned"
         },
@@ -1883,14 +1883,14 @@
         {
           "epc_code": "CUF0020B39604CF2327",
           "rssi_baseline": -41,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.95,
           "status": "Unscanned"
         },
         {
           "epc_code": "CUF0021B879F2F1529C",
           "rssi_baseline": -39,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.97,
           "status": "Unscanned"
         },
@@ -1904,14 +1904,14 @@
         {
           "epc_code": "CUF0023ED5CDE3E1A15",
           "rssi_baseline": -41,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.95,
           "status": "Unscanned"
         },
         {
           "epc_code": "CUF0024ACB87FA53E1D",
           "rssi_baseline": -39,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.97,
           "status": "Unscanned"
         },
@@ -1925,14 +1925,14 @@
         {
           "epc_code": "CUF00263F4843384193",
           "rssi_baseline": -42,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.94,
           "status": "Unscanned"
         },
         {
           "epc_code": "CUF00277225D19B0F0F",
           "rssi_baseline": -41,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.95,
           "status": "Unscanned"
         }
@@ -1996,14 +1996,14 @@
         {
           "epc_code": "HEL00018C8FCF9FA908",
           "rssi_baseline": -53,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.83,
           "status": "Scanned"
         },
         {
           "epc_code": "HEL00029CA4049A3CA4",
           "rssi_baseline": -51,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.85,
           "status": "Scanned"
         },
@@ -2017,14 +2017,14 @@
         {
           "epc_code": "HEL000486B5B059CB75",
           "rssi_baseline": -52,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.84,
           "status": "Scanned"
         },
         {
           "epc_code": "HEL0005C555C45B9E8A",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.86,
           "status": "Scanned"
         },
@@ -2038,14 +2038,14 @@
         {
           "epc_code": "HEL00071037C1DDD8FE",
           "rssi_baseline": -51,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.85,
           "status": "Scanned"
         },
         {
           "epc_code": "HEL0008658864E7FEB1",
           "rssi_baseline": -52,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.84,
           "status": "Scanned"
         },
@@ -2059,14 +2059,14 @@
         {
           "epc_code": "HEL000A6AF305A41AA4",
           "rssi_baseline": -51,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.85,
           "status": "Scanned"
         },
         {
           "epc_code": "HEL000B5E178E091802",
           "rssi_baseline": -53,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.83,
           "status": "Scanned"
         },
@@ -2080,14 +2080,14 @@
         {
           "epc_code": "HEL000D978D77835773",
           "rssi_baseline": -52,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.84,
           "status": "Scanned"
         },
         {
           "epc_code": "HEL000E146FC1C4B53E",
           "rssi_baseline": -54,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.82,
           "status": "Scanned"
         },
@@ -2101,14 +2101,14 @@
         {
           "epc_code": "HEL00104595E19E41DE",
           "rssi_baseline": -53,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.83,
           "status": "Scanned"
         },
         {
           "epc_code": "HEL001175E702EFE29F",
           "rssi_baseline": -52,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.84,
           "status": "Scanned"
         },
@@ -2122,14 +2122,14 @@
         {
           "epc_code": "HEL00136EF53BAC59BF",
           "rssi_baseline": -51,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.85,
           "status": "Scanned"
         },
         {
           "epc_code": "HEL0014E9654BAFAAD9",
           "rssi_baseline": -54,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.82,
           "status": "Scanned"
         },
@@ -2143,14 +2143,14 @@
         {
           "epc_code": "HEL0016AE4194B86143",
           "rssi_baseline": -53,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.83,
           "status": "Scanned"
         },
         {
           "epc_code": "HEL001745997DD99D71",
           "rssi_baseline": -52,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.84,
           "status": "Scanned"
         },
@@ -2164,14 +2164,14 @@
         {
           "epc_code": "HEL0019BA72F6B8BCA1",
           "rssi_baseline": -51,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.85,
           "status": "Scanned"
         },
         {
           "epc_code": "HEL001AD40D19689D53",
           "rssi_baseline": -52,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.84,
           "status": "Scanned"
         },
@@ -2185,14 +2185,14 @@
         {
           "epc_code": "HEL001C7F368EC0115F",
           "rssi_baseline": -51,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.85,
           "status": "Scanned"
         },
         {
           "epc_code": "HEL001DFE3283422185",
           "rssi_baseline": -54,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.82,
           "status": "Scanned"
         },
@@ -2206,14 +2206,14 @@
         {
           "epc_code": "HEL001FBD20CFAB2B5E",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.86,
           "status": "Unscanned"
         },
         {
           "epc_code": "HEL0020CB111BBFBB01",
           "rssi_baseline": -53,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.83,
           "status": "Unscanned"
         },
@@ -2227,14 +2227,14 @@
         {
           "epc_code": "HEL002215073F6A1058",
           "rssi_baseline": -54,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.82,
           "status": "Unscanned"
         },
         {
           "epc_code": "HEL0023CCAE49AB295A",
           "rssi_baseline": -51,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.85,
           "status": "Unscanned"
         },
@@ -2248,14 +2248,14 @@
         {
           "epc_code": "HEL002569995DDBED0B",
           "rssi_baseline": -52,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.84,
           "status": "Unscanned"
         },
         {
           "epc_code": "HEL00269074277D716A",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.86,
           "status": "Unscanned"
         },
@@ -2319,14 +2319,14 @@
         {
           "epc_code": "GPS00005BC1008CCE97",
           "rssi_baseline": -44,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.93,
           "status": "Scanned"
         },
         {
           "epc_code": "GPS0001FA7B4628EFDF",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.91,
           "status": "Scanned"
         },
@@ -2340,14 +2340,14 @@
         {
           "epc_code": "GPS0003FA9AE83F034C",
           "rssi_baseline": -47,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.9,
           "status": "Scanned"
         },
         {
           "epc_code": "GPS00046AF259C7083F",
           "rssi_baseline": -44,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.93,
           "status": "Scanned"
         },
@@ -2361,14 +2361,14 @@
         {
           "epc_code": "GPS0006DFB5679A59E6",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.91,
           "status": "Scanned"
         },
         {
           "epc_code": "GPS00077524CBA6EE2F",
           "rssi_baseline": -45,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.92,
           "status": "Scanned"
         },
@@ -2382,14 +2382,14 @@
         {
           "epc_code": "GPS00096DABBE27B29E",
           "rssi_baseline": -44,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.93,
           "status": "Scanned"
         },
         {
           "epc_code": "GPS000A5D9BB08BC8FF",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.91,
           "status": "Scanned"
         },
@@ -2403,14 +2403,14 @@
         {
           "epc_code": "GPS000C54225490EC5D",
           "rssi_baseline": -47,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.9,
           "status": "Scanned"
         },
         {
           "epc_code": "GPS000D882C34962985",
           "rssi_baseline": -43,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.94,
           "status": "Scanned"
         },
@@ -2424,14 +2424,14 @@
         {
           "epc_code": "GPS000FC8486BB4D1BC",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.91,
           "status": "Scanned"
         },
         {
           "epc_code": "GPS001057E9D00A881D",
           "rssi_baseline": -45,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.92,
           "status": "Scanned"
         },
@@ -2445,14 +2445,14 @@
         {
           "epc_code": "GPS0012DFAD10C62467",
           "rssi_baseline": -44,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.93,
           "status": "Scanned"
         },
         {
           "epc_code": "GPS00132F01CF359580",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.91,
           "status": "Scanned"
         },
@@ -2466,14 +2466,14 @@
         {
           "epc_code": "GPS00154331E84DDFD3",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.91,
           "status": "Scanned"
         },
         {
           "epc_code": "GPS0016801B6AAE0588",
           "rssi_baseline": -45,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.92,
           "status": "Scanned"
         },
@@ -2487,14 +2487,14 @@
         {
           "epc_code": "GPS0018E743EA4D89C9",
           "rssi_baseline": -44,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.93,
           "status": "Scanned"
         },
         {
           "epc_code": "GPS0019020BCED231C4",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.91,
           "status": "Scanned"
         },
@@ -2508,14 +2508,14 @@
         {
           "epc_code": "GPS001BA735ECF316E0",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.91,
           "status": "Scanned"
         },
         {
           "epc_code": "GPS001C04D4E9BCFDFF",
           "rssi_baseline": -45,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.92,
           "status": "Scanned"
         },
@@ -2529,14 +2529,14 @@
         {
           "epc_code": "GPS001EF87CA9E911D4",
           "rssi_baseline": -44,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.93,
           "status": "Unscanned"
         },
         {
           "epc_code": "GPS001F8F3008881CAB",
           "rssi_baseline": -43,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.94,
           "status": "Unscanned"
         },
@@ -2550,14 +2550,14 @@
         {
           "epc_code": "GPS0021A41B962573C0",
           "rssi_baseline": -45,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.92,
           "status": "Unscanned"
         },
         {
           "epc_code": "GPS0022A7D47FCE0D68",
           "rssi_baseline": -44,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.93,
           "status": "Unscanned"
         },
@@ -2571,14 +2571,14 @@
         {
           "epc_code": "GPS00244B18415558B3",
           "rssi_baseline": -45,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.92,
           "status": "Unscanned"
         },
         {
           "epc_code": "GPS0025C75CE456B681",
           "rssi_baseline": -47,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.9,
           "status": "Unscanned"
         },
@@ -2592,7 +2592,7 @@
         {
           "epc_code": "GPS0027FF1534CE1DB2",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.91,
           "status": "Unscanned"
         }
@@ -2649,7 +2649,7 @@
         {
           "epc_code": "CAM0000D6925DC3A8AF",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.88,
           "status": "Scanned"
         },
@@ -2663,14 +2663,14 @@
         {
           "epc_code": "CAM00026091ABF608D0",
           "rssi_baseline": -47,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.89,
           "status": "Scanned"
         },
         {
           "epc_code": "CAM00032DFEDFB6688A",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.86,
           "status": "Scanned"
         },
@@ -2684,14 +2684,14 @@
         {
           "epc_code": "CAM0005BFD0EEF9BC59",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.9,
           "status": "Scanned"
         },
         {
           "epc_code": "CAM00061F93DBC8401F",
           "rssi_baseline": -49,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.87,
           "status": "Scanned"
         },
@@ -2705,14 +2705,14 @@
         {
           "epc_code": "CAM0008BE6C7C9C6E33",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.86,
           "status": "Scanned"
         },
         {
           "epc_code": "CAM0009A1651A030BC5",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.88,
           "status": "Scanned"
         },
@@ -2726,14 +2726,14 @@
         {
           "epc_code": "CAM000B27D4A275FA28",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.9,
           "status": "Scanned"
         },
         {
           "epc_code": "CAM000C6F28A12D19D6",
           "rssi_baseline": -47,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.89,
           "status": "Scanned"
         },
@@ -2747,14 +2747,14 @@
         {
           "epc_code": "CAM000EE0E6C939645D",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.88,
           "status": "Scanned"
         },
         {
           "epc_code": "CAM000F9EEAD97E7F4A",
           "rssi_baseline": -49,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.87,
           "status": "Scanned"
         },
@@ -2768,14 +2768,14 @@
         {
           "epc_code": "CAM0011C83367ED6D9B",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.9,
           "status": "Scanned"
         },
         {
           "epc_code": "CAM00125EEF2C197C2B",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.86,
           "status": "Scanned"
         },
@@ -2789,14 +2789,14 @@
         {
           "epc_code": "CAM0014EA87E161C93C",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.88,
           "status": "Scanned"
         },
         {
           "epc_code": "CAM0015260C85DAA535",
           "rssi_baseline": -49,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.87,
           "status": "Scanned"
         },
@@ -2810,14 +2810,14 @@
         {
           "epc_code": "CAM001731C84FEAC172",
           "rssi_baseline": -46,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.9,
           "status": "Scanned"
         },
         {
           "epc_code": "CAM0018516B2B63003A",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.86,
           "status": "Scanned"
         },
@@ -2831,14 +2831,14 @@
         {
           "epc_code": "CAM001A706C8EA53DD2",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.88,
           "status": "Scanned"
         },
         {
           "epc_code": "CAM001B55CF6C0C9713",
           "rssi_baseline": -49,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.87,
           "status": "Scanned"
         },
@@ -2852,14 +2852,14 @@
         {
           "epc_code": "CAM001D5F67DB3FA00F",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.86,
           "status": "Scanned"
         },
         {
           "epc_code": "CAM001E3F0B77FACFEA",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.88,
           "status": "Unscanned"
         },
@@ -2873,14 +2873,14 @@
         {
           "epc_code": "CAM0020FA52BF25CC2D",
           "rssi_baseline": -49,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.87,
           "status": "Unscanned"
         },
         {
           "epc_code": "CAM0021112E44C8992D",
           "rssi_baseline": -47,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.89,
           "status": "Unscanned"
         },
@@ -2894,14 +2894,14 @@
         {
           "epc_code": "CAM0023781DA0C52693",
           "rssi_baseline": -49,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.87,
           "status": "Unscanned"
         },
         {
           "epc_code": "CAM002458A35EF4284F",
           "rssi_baseline": -47,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.89,
           "status": "Unscanned"
         },
@@ -2915,14 +2915,14 @@
         {
           "epc_code": "CAM00267DE5FD0D38F7",
           "rssi_baseline": -50,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.86,
           "status": "Unscanned"
         },
         {
           "epc_code": "CAM00270174FC309AF4",
           "rssi_baseline": -48,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.88,
           "status": "Unscanned"
         }
@@ -2986,14 +2986,14 @@
         {
           "epc_code": "WHI00010DABC0CB7ABD",
           "rssi_baseline": -37,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.99,
           "status": "Scanned"
         },
         {
           "epc_code": "WHI000203BE3A2E83F2",
           "rssi_baseline": -39,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.97,
           "status": "Scanned"
         },
@@ -3007,14 +3007,14 @@
         {
           "epc_code": "WHI00040CAAACD926BE",
           "rssi_baseline": -36,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.99,
           "status": "Scanned"
         },
         {
           "epc_code": "WHI0005378C9404508F",
           "rssi_baseline": -39,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.97,
           "status": "Scanned"
         },
@@ -3028,14 +3028,14 @@
         {
           "epc_code": "WHI0007A23E9753371C",
           "rssi_baseline": -38,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.98,
           "status": "Scanned"
         },
         {
           "epc_code": "WHI0008BB7F3CB2FF17",
           "rssi_baseline": -40,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.96,
           "status": "Scanned"
         },
@@ -3049,14 +3049,14 @@
         {
           "epc_code": "WHI000A0F7074FAA714",
           "rssi_baseline": -38,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.98,
           "status": "Scanned"
         },
         {
           "epc_code": "WHI000B7E53FABDA801",
           "rssi_baseline": -39,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.97,
           "status": "Scanned"
         },
@@ -3070,14 +3070,14 @@
         {
           "epc_code": "WHI000D28E92079F277",
           "rssi_baseline": -38,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.98,
           "status": "Scanned"
         },
         {
           "epc_code": "WHI000E1F0C72E8CDDB",
           "rssi_baseline": -37,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.99,
           "status": "Scanned"
         },
@@ -3091,14 +3091,14 @@
         {
           "epc_code": "WHI00103FBD91C3BFBE",
           "rssi_baseline": -38,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.98,
           "status": "Scanned"
         },
         {
           "epc_code": "WHI0011280C69EA4C84",
           "rssi_baseline": -40,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.96,
           "status": "Scanned"
         },
@@ -3112,14 +3112,14 @@
         {
           "epc_code": "WHI001320F0B4B30F1F",
           "rssi_baseline": -38,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.98,
           "status": "Scanned"
         },
         {
           "epc_code": "WHI0014EA930A815A3A",
           "rssi_baseline": -37,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.99,
           "status": "Scanned"
         },
@@ -3133,14 +3133,14 @@
         {
           "epc_code": "WHI0016EB31BE11544E",
           "rssi_baseline": -38,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.98,
           "status": "Scanned"
         },
         {
           "epc_code": "WHI0017E609460B373D",
           "rssi_baseline": -40,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.96,
           "status": "Scanned"
         },
@@ -3154,14 +3154,14 @@
         {
           "epc_code": "WHI00193053CAA47AAD",
           "rssi_baseline": -38,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.98,
           "status": "Scanned"
         },
         {
           "epc_code": "WHI001AA624B4E66FEF",
           "rssi_baseline": -38,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.98,
           "status": "Scanned"
         },
@@ -3175,14 +3175,14 @@
         {
           "epc_code": "WHI001CC7B9EE98EFC3",
           "rssi_baseline": -39,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.97,
           "status": "Scanned"
         },
         {
           "epc_code": "WHI001DA685554EED2F",
           "rssi_baseline": -38,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.98,
           "status": "Scanned"
         },
@@ -3196,14 +3196,14 @@
         {
           "epc_code": "WHI001FEA5302C131F2",
           "rssi_baseline": -39,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.97,
           "status": "Unscanned"
         },
         {
           "epc_code": "WHI00205315406B184E",
           "rssi_baseline": -37,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.98,
           "status": "Unscanned"
         },
@@ -3217,14 +3217,14 @@
         {
           "epc_code": "WHI00223C556D163036",
           "rssi_baseline": -37,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.99,
           "status": "Unscanned"
         },
         {
           "epc_code": "WHI0023EF557383F76C",
           "rssi_baseline": -39,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.97,
           "status": "Unscanned"
         },
@@ -3238,14 +3238,14 @@
         {
           "epc_code": "WHI0025BFC79AE4F591",
           "rssi_baseline": -40,
-          "antenna": 1,
+          "antenna": 2,
           "read_probability": 0.96,
           "status": "Unscanned"
         },
         {
           "epc_code": "WHI002639ABA830EA0C",
           "rssi_baseline": -37,
-          "antenna": 1,
+          "antenna": 3,
           "read_probability": 0.99,
           "status": "Unscanned"
         },
